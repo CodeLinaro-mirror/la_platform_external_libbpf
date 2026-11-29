@@ -61,6 +61,7 @@ genrule {
 
 cc_library_headers {
     name: "libbpf_build_headers",
+    host_supported: true,
     apex_available: [
         "//apex_available:platform",
         "com.android.uprobestats",
